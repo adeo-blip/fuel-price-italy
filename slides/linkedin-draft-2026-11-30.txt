@@ -1,0 +1,15 @@
+Today the Fuel Dashboard rotation landed on Molise, and it turned up the sharpest region-versus-Italy gap I've seen in the data so far.
+
+Petrol and diesel in Molise are unremarkable: self-service Benzina at 1.9396 EUR/L against a national 1.9338, Gasolio at 2.2251 against 2.2157. Within a cent of the country, both of them, and both tracking the national weekly curve to within a tenth of a percentage point since late July.
+
+Metano is a different story. Molise reads 1.9990 EUR/L versus a national 2.1152 - an 11.62-cent discount. And it got there the hard way: Molise's weekly CNG average has climbed 29.41% since the week of 20 July, which sounds like a lot until you see that Italy's climbed 40.84% over the same weeks. The region rose steeply and still fell behind by 11.4 percentage points. In July its CNG sat 2.16% above the national average; last week it sat 6.13% below. LPG is doing a quieter version of the same thing: up 3.17% locally against 9.83% nationally.
+
+Fuel Dashboard tracks all four Italian road fuels - Benzina, Gasolio, GPL, Metano - across 23,991 registered stations, 324 brands and 5,390 municipalities, using the MIMIT open-data exports. You can slice it by region, province, municipality, operator or brand: https://adeo-blip.github.io/fuel-price-italy/
+
+Here's the part I actually want to make a case for. None of this was assembled by hand. The whole thing - fetching the data, rebuilding the dataset, rotating to a different region each day, re-aggregating the weekly series, comparing region against country, writing the analysis, generating a ten-page Word report, and deploying the site - runs unattended on a pipeline I built with Claude Code. The region wasn't my choice today; a date-keyed rotation picked Molise.
+
+The spreadsheet version of this project exists in a parallel universe where I download two CSVs every morning, paste them into Excel, drag formulas down a few thousand rows, and write a paragraph. Forty minutes a day, and the first thing to get dropped when the week gets busy is the weekly re-aggregation - which is exactly where today's finding came from. A divergence that builds over four months is invisible in a daily snapshot. AI tooling didn't just make this faster; it made the analysis that nobody has time to do by hand into the default output.
+
+#DataEngineering #OpenData #AI #ClaudeCode #Automation #Italy #EnergyMarkets #Analytics
+
+Adeo Patapo · adeopatapo@gmail.com
