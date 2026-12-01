@@ -1,0 +1,15 @@
+Today the Fuel Dashboard spotlight falls on Piemonte, and the interesting number is not the one on the big roadside signs.
+
+Petrol is the fuel everyone watches, and in Piemonte it is boring right now: 1.9321 EUR/L self-service on 30 November, down a fraction of a cent on the day, and down 2.07% across the eighteen weeks tracked since late July. Diesel is similarly quiet at 2.2146 EUR/L.
+
+Methane is a completely different picture. Piemonte's weekly self-service average has gone from 1.4651 EUR/kg in week 30 to 2.0967 EUR/kg in week 49 — a 43.11% rise, and the highest weekly level in the whole tracked series. Nationally methane rose 41.02% over the same weeks, so the region ran slightly hotter than the country.
+
+The second finding is about LPG. Piemonte has always been the cheap place to fill an LPG tank, but that advantage is quietly disappearing: the region's discount to the national average has shrunk from 4.6 cents per litre in week 30 to 2.0 cents in week 49, a 57% narrowing, because regional LPG rose 14.22% against a national 9.88%.
+
+Fuel Dashboard tracks every fuel at every reporting Italian service station from the MIMIT open data — 23,990 registered stations, 21,697 reporting on this run, across 324 brands and 5,391 municipalities. Each morning it rebuilds the national dataset, rotates to a different region, runs the weekly trend analysis and publishes a full report. Explore it here: https://adeo-blip.github.io/fuel-price-italy/
+
+Here is the part I think matters for anyone still doing this kind of work by hand. This entire thing — the data refresh, the aggregation, the region rotation, the week-by-week trend analysis across four fuels and two geographies, the written report, the deployment — runs unattended every day, built with Claude Code. The traditional version of this job is an Excel sheet somebody opens every morning to paste in a new export, drag formulas down and refresh a pivot table, and the analysis quality drops the moment that person gets busy or bored. With AI tooling you build the pipeline once and the marginal cost of tomorrow's edition is zero, while the reasoning on top of the numbers is written fresh rather than being a template with new figures dropped in. That is a genuinely different deal from a spreadsheet, and it is available to anyone willing to spend an afternoon setting it up.
+
+#OpenData #DataEngineering #ClaudeCode #AI #Automation #Energy #Italy #FuelPrices #Analytics
+
+Adeo Patapo · adeopatapo@gmail.com
