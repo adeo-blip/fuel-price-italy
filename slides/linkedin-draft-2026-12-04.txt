@@ -1,0 +1,9 @@
+Today's Fuel Dashboard spotlight is on Sicilia — and the region's Metano prices tell a strange story. After sitting completely frozen at €1.839/L for six straight weeks this summer, the price jumped 14.8% almost overnight in early November. Even with that jump, Sicilia's Metano has still risen only about 22% since late July, versus a 41% climb in the national average over the same stretch — making the island one of the more interesting outliers in today's data.
+
+Fuel Dashboard is a free, self-updating dashboard and daily report tracking fuel prices across all 20 Italian regions, built entirely with Claude Code. Every price, every weekly trend, and every word of analysis in today's report is generated automatically from the official MIMIT feeds — no manual spreadsheet, no copy-pasting numbers, no missed days. Explore the full interactive dashboard, switch between brands, regions, provinces and municipalities, and read today's full regional report at https://adeo-blip.github.io/fuel-price-italy/.
+
+This is also a small case study in what's now possible with AI coding tools: a project like this used to mean a part-time job maintaining an Excel sheet. Instead, Claude Code pulls the data, computes the trends, writes the analysis, generates a formatted Word report, and redeploys the live site — fully unattended, every single day.
+
+#FuelPrices #Italy #Sicilia #DataDashboard #ClaudeCode #AI #OpenData #EnergyPrices
+
+Adeo Patapo · adeopatapo@gmail.com
