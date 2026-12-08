@@ -1,0 +1,11 @@
+Today's Fuel Dashboard spotlight lands on Valle d'Aosta — and the standout number isn't petrol or diesel, it's methane. Back in September, metano in this Alpine region cost nearly 11 cents more per litre than the Italian average. Today it's about 10 cents cheaper. That's a swing of roughly 21 cents in the region's relative position in under three months, because national metano prices climbed much faster than the region's own.
+
+Benzina and Gasolio told a quieter story: both moved almost in lockstep with the national average all year, each sitting about 1.5 cents off the national price today.
+
+Fuel Dashboard is a live, self-updating site tracking Italy's fuel prices by region, province, municipality, and brand, rebuilt from the official MIMIT feed every single day — benzina, gasolio, GPL, and metano, nationwide. No one opens Excel to update it. The entire pipeline — pulling the data, picking today's regional spotlight, computing the weekly trend analysis, writing this report, and publishing it — runs unattended, built with Claude Code. That's the case I'd make to anyone still maintaining a fuel-price spreadsheet by hand: an AI coding agent can turn that daily chore into a standing report that writes itself every morning, without anyone remembering to open a file.
+
+Take a look and explore your own region, province, or favorite brand: https://adeo-blip.github.io/fuel-price-italy/
+
+#FuelPrices #Italy #DataEngineering #ClaudeCode #AI #OpenData #Dashboard #Automation
+
+Adeo Patapo · adeopatapo@gmail.com

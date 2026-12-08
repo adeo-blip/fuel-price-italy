@@ -1,2170 +1,2216 @@
 {
-  "date": "2026-12-04",
-  "region": "Sicilia",
-  "region_index": 14,
+  "date": "2026-12-08",
+  "region": "Valle d'Aosta",
+  "region_index": 18,
   "region_cycle_length": 20,
   "history": [
     {
       "date": "2026-07-21",
       "Benzina": {
-        "self": 1.9686,
-        "served": 2.1102
+        "self": 1.9731,
+        "served": 2.1089
       },
       "Gasolio": {
-        "self": 2.17,
-        "served": 2.3206
+        "self": 2.148,
+        "served": 2.3042
       },
       "GPL": {
-        "self": 0.7957,
-        "served": 0.8032
+        "self": null,
+        "served": 0.8812
       },
       "Metano": {
-        "self": 1.759,
-        "served": 1.8288
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1786
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-22",
       "Benzina": {
-        "self": 1.9733,
-        "served": 2.1141
+        "self": 1.9791,
+        "served": 2.1143
       },
       "Gasolio": {
-        "self": 2.185,
-        "served": 2.3344
+        "self": 2.1612,
+        "served": 2.3177
       },
       "GPL": {
-        "self": 0.7959,
-        "served": 0.8027
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.799,
-        "served": 1.8307
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1784
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-23",
       "Benzina": {
-        "self": 1.9804,
-        "served": 2.1208
+        "self": 1.9857,
+        "served": 2.1213
       },
       "Gasolio": {
-        "self": 2.1999,
-        "served": 2.3492
+        "self": 2.1783,
+        "served": 2.3337
       },
       "GPL": {
-        "self": 0.7967,
-        "served": 0.8026
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.799,
-        "served": 1.8318
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1782
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-24",
       "Benzina": {
-        "self": 1.9898,
-        "served": 2.1304
+        "self": 1.9913,
+        "served": 2.1298
       },
       "Gasolio": {
-        "self": 2.216,
-        "served": 2.364
+        "self": 2.1927,
+        "served": 2.3476
       },
       "GPL": {
-        "self": 0.7967,
-        "served": 0.8021
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.799,
-        "served": 1.8391
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1783
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-25",
       "Benzina": {
-        "self": 2.0022,
-        "served": 2.142
+        "self": 2.0079,
+        "served": 2.1438
       },
       "Gasolio": {
-        "self": 2.2386,
-        "served": 2.3867
+        "self": 2.2131,
+        "served": 2.3662
       },
       "GPL": {
-        "self": 0.7966,
-        "served": 0.8021
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8418
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1785
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-26",
       "Benzina": {
-        "self": 2.0042,
-        "served": 2.1443
+        "self": 2.0094,
+        "served": 2.1438
       },
       "Gasolio": {
-        "self": 2.2435,
-        "served": 2.3916
+        "self": 2.2191,
+        "served": 2.3714
       },
       "GPL": {
-        "self": 0.7966,
-        "served": 0.8021
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8434
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1785
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-27",
       "Benzina": {
-        "self": 2.0047,
-        "served": 2.1449
+        "self": 2.0104,
+        "served": 2.1452
       },
       "Gasolio": {
-        "self": 2.2441,
-        "served": 2.3929
+        "self": 2.2243,
+        "served": 2.3777
       },
       "GPL": {
-        "self": 0.797,
-        "served": 0.802
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8444
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1785
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-28",
       "Benzina": {
-        "self": 2.0067,
-        "served": 2.1466
+        "self": 2.0153,
+        "served": 2.1498
       },
       "Gasolio": {
-        "self": 2.2366,
-        "served": 2.387
+        "self": 2.2088,
+        "served": 2.3644
       },
       "GPL": {
-        "self": 0.797,
-        "served": 0.8015
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8495
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1784
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-29",
       "Benzina": {
-        "self": 2.0058,
-        "served": 2.1455
+        "self": 2.0158,
+        "served": 2.1498
       },
       "Gasolio": {
-        "self": 2.1483,
-        "served": 2.3005
+        "self": 2.1035,
+        "served": 2.251
       },
       "GPL": {
-        "self": 0.797,
-        "served": 0.8013
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8495
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1784
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-30",
       "Benzina": {
-        "self": 2.0069,
-        "served": 2.1467
+        "self": 2.0187,
+        "served": 2.1561
       },
       "Gasolio": {
-        "self": 2.1402,
-        "served": 2.2929
+        "self": 2.0963,
+        "served": 2.2513
       },
       "GPL": {
-        "self": 0.7971,
-        "served": 0.8013
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8515
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1997,
-        "reporting": 1784
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-07-31",
       "Benzina": {
-        "self": 2.0101,
-        "served": 2.1493
+        "self": 2.0262,
+        "served": 2.1604
       },
       "Gasolio": {
-        "self": 2.1403,
-        "served": 2.2915
+        "self": 2.1228,
+        "served": 2.2747
       },
       "GPL": {
-        "self": 0.7971,
-        "served": 0.8006
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8515
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1784
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-01",
       "Benzina": {
-        "self": 2.011,
-        "served": 2.1501
+        "self": 2.0285,
+        "served": 2.1541
       },
       "Gasolio": {
-        "self": 2.1483,
-        "served": 2.2985
+        "self": 2.1305,
+        "served": 2.2838
       },
       "GPL": {
-        "self": 0.7971,
-        "served": 0.8006
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8533
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1785
+        "registered": 85,
+        "reporting": 69
       }
     },
     {
       "date": "2026-08-02",
       "Benzina": {
-        "self": 2.0118,
-        "served": 2.1508
+        "self": 2.0301,
+        "served": 2.161
       },
       "Gasolio": {
-        "self": 2.1517,
-        "served": 2.3016
+        "self": 2.1338,
+        "served": 2.2893
       },
       "GPL": {
-        "self": 0.7963,
-        "served": 0.8005
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8647
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1785
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-03",
       "Benzina": {
-        "self": 2.0117,
-        "served": 2.1509
+        "self": 2.0304,
+        "served": 2.1614
       },
       "Gasolio": {
-        "self": 2.1527,
-        "served": 2.3036
+        "self": 2.1321,
+        "served": 2.2866
       },
       "GPL": {
-        "self": 0.7963,
-        "served": 0.8005
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8647
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1785
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-04",
       "Benzina": {
-        "self": 2.0121,
-        "served": 2.1512
+        "self": 2.03,
+        "served": 2.1616
       },
       "Gasolio": {
-        "self": 2.1546,
-        "served": 2.3051
+        "self": 2.1368,
+        "served": 2.2909
       },
       "GPL": {
-        "self": 0.7963,
-        "served": 0.8004
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8647
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1784
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-05",
       "Benzina": {
-        "self": 2.0106,
-        "served": 2.1487
+        "self": 2.0297,
+        "served": 2.1614
       },
       "Gasolio": {
-        "self": 2.1511,
-        "served": 2.3002
+        "self": 2.1389,
+        "served": 2.2906
       },
       "GPL": {
-        "self": 0.7967,
-        "served": 0.8005
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8647
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1783
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-06",
       "Benzina": {
-        "self": 2.0085,
-        "served": 2.1465
+        "self": 2.0296,
+        "served": 2.1619
       },
       "Gasolio": {
-        "self": 2.1452,
-        "served": 2.2942
+        "self": 2.1357,
+        "served": 2.289
       },
       "GPL": {
-        "self": 0.7967,
-        "served": 0.8001
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8667
+        "self": 1.559,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1782
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-07",
       "Benzina": {
-        "self": 2.0064,
-        "served": 2.1448
+        "self": 2.0259,
+        "served": 2.1596
       },
       "Gasolio": {
-        "self": 2.138,
-        "served": 2.2868
+        "self": 2.1263,
+        "served": 2.2818
       },
       "GPL": {
-        "self": 0.7967,
-        "served": 0.8
+        "self": null,
+        "served": 0.8812
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8713
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1782
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-08",
       "Benzina": {
-        "self": 2.004,
-        "served": 2.1425
+        "self": 2.0248,
+        "served": 2.1593
       },
       "Gasolio": {
-        "self": 2.1325,
-        "served": 2.2814
+        "self": 2.1237,
+        "served": 2.2797
       },
       "GPL": {
-        "self": 0.7967,
-        "served": 0.8012
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8713
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1781
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-09",
       "Benzina": {
-        "self": 2.0033,
-        "served": 2.1417
+        "self": 2.0242,
+        "served": 2.1577
       },
       "Gasolio": {
-        "self": 2.1306,
-        "served": 2.2795
+        "self": 2.1223,
+        "served": 2.279
       },
       "GPL": {
-        "self": 0.7967,
-        "served": 0.8017
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8713
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-10",
       "Benzina": {
-        "self": 2.0031,
-        "served": 2.1416
+        "self": 2.0236,
+        "served": 2.1568
       },
       "Gasolio": {
-        "self": 2.13,
-        "served": 2.2787
+        "self": 2.1214,
+        "served": 2.2777
       },
       "GPL": {
-        "self": 0.7967,
-        "served": 0.802
+        "self": null,
+        "served": 0.8792
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8713
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-11",
       "Benzina": {
-        "self": 2.0015,
-        "served": 2.1397
+        "self": 2.0209,
+        "served": 2.1537
       },
       "Gasolio": {
-        "self": 2.1276,
-        "served": 2.2758
+        "self": 2.1188,
+        "served": 2.2762
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8026
+        "self": null,
+        "served": 0.8812
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8713
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-12",
       "Benzina": {
-        "self": 2.0022,
-        "served": 2.1407
+        "self": 2.0218,
+        "served": 2.1548
       },
       "Gasolio": {
-        "self": 2.1282,
-        "served": 2.2765
+        "self": 2.1219,
+        "served": 2.28
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8023
+        "self": null,
+        "served": 0.8852
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8753
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-13",
       "Benzina": {
-        "self": 2.0032,
-        "served": 2.1424
+        "self": 2.0227,
+        "served": 2.155
       },
       "Gasolio": {
-        "self": 2.133,
-        "served": 2.2818
+        "self": 2.1323,
+        "served": 2.2917
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8019
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8753
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-14",
       "Benzina": {
-        "self": 2.0045,
-        "served": 2.144
+        "self": 2.0218,
+        "served": 2.1546
       },
       "Gasolio": {
-        "self": 2.138,
-        "served": 2.2865
+        "self": 2.1388,
+        "served": 2.2971
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.802
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8761
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1780
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-15",
       "Benzina": {
-        "self": 2.006,
-        "served": 2.1453
+        "self": 2.0221,
+        "served": 2.155
       },
       "Gasolio": {
-        "self": 2.1409,
-        "served": 2.2889
+        "self": 2.1438,
+        "served": 2.3001
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8027
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8721
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1780
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-16",
       "Benzina": {
-        "self": 2.0063,
-        "served": 2.1455
+        "self": 2.0221,
+        "served": 2.155
       },
       "Gasolio": {
-        "self": 2.1412,
-        "served": 2.2891
+        "self": 2.1438,
+        "served": 2.3001
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8027
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8721
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1780
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-17",
       "Benzina": {
-        "self": 2.0066,
-        "served": 2.1455
+        "self": 2.0221,
+        "served": 2.1566
       },
       "Gasolio": {
-        "self": 2.1419,
-        "served": 2.2902
+        "self": 2.1445,
+        "served": 2.3023
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8026
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8721
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-18",
       "Benzina": {
-        "self": 2.008,
-        "served": 2.1466
+        "self": 2.0247,
+        "served": 2.1571
       },
       "Gasolio": {
-        "self": 2.1462,
-        "served": 2.2938
+        "self": 2.1507,
+        "served": 2.3059
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8017
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8699
+        "self": 1.599,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-20",
       "Benzina": {
-        "self": 2.0174,
-        "served": 2.1555
+        "self": 2.0285,
+        "served": 2.16
       },
       "Gasolio": {
-        "self": 2.1657,
-        "served": 2.3119
+        "self": 2.1638,
+        "served": 2.3168
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8023
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8712
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-21",
       "Benzina": {
-        "self": 2.0193,
-        "served": 2.1583
+        "self": 2.0322,
+        "served": 2.166
       },
       "Gasolio": {
-        "self": 2.1706,
-        "served": 2.3176
+        "self": 2.1713,
+        "served": 2.3246
       },
       "GPL": {
-        "self": 0.7978,
-        "served": 0.8018
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8753
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-22",
       "Benzina": {
-        "self": 2.0232,
-        "served": 2.161
+        "self": 2.0368,
+        "served": 2.1696
       },
       "Gasolio": {
-        "self": 2.176,
-        "served": 2.3219
+        "self": 2.1766,
+        "served": 2.3279
       },
       "GPL": {
-        "self": 0.7982,
-        "served": 0.8018
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8759
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1993,
-        "reporting": 1774
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-24",
       "Benzina": {
-        "self": 2.0247,
-        "served": 2.1628
+        "self": 2.0378,
+        "served": 2.1721
       },
       "Gasolio": {
-        "self": 2.1783,
-        "served": 2.3254
+        "self": 2.1785,
+        "served": 2.3322
       },
       "GPL": {
-        "self": 0.7975,
-        "served": 0.8022
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8759
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1993,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-25",
       "Benzina": {
-        "self": 2.0289,
-        "served": 2.1671
+        "self": 2.0428,
+        "served": 2.1775
       },
       "Gasolio": {
-        "self": 2.183,
-        "served": 2.3299
+        "self": 2.1829,
+        "served": 2.3365
       },
       "GPL": {
-        "self": 0.7975,
-        "served": 0.8021
+        "self": null,
+        "served": 0.8912
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8739
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1993,
-        "reporting": 1774
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-27",
       "Benzina": {
-        "self": 2.0312,
-        "served": 2.1701
+        "self": 2.0447,
+        "served": 2.1796
       },
       "Gasolio": {
-        "self": 2.1828,
-        "served": 2.3301
+        "self": 2.1844,
+        "served": 2.3389
       },
       "GPL": {
-        "self": 0.7975,
-        "served": 0.8016
+        "self": null,
+        "served": 0.8912
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8821
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1993,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-29",
       "Benzina": {
-        "self": 2.0315,
-        "served": 2.1707
+        "self": 2.0426,
+        "served": 2.1796
       },
       "Gasolio": {
-        "self": 2.1798,
-        "served": 2.3273
+        "self": 2.1825,
+        "served": 2.3384
       },
       "GPL": {
-        "self": 0.7975,
-        "served": 0.8016
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8821
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1993,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-30",
       "Benzina": {
-        "self": 2.0318,
-        "served": 2.1709
+        "self": 2.0426,
+        "served": 2.1796
       },
       "Gasolio": {
-        "self": 2.179,
-        "served": 2.3264
+        "self": 2.1825,
+        "served": 2.3384
       },
       "GPL": {
-        "self": 0.7976,
-        "served": 0.8016
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8821
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1993,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-08-31",
       "Benzina": {
-        "self": 2.0326,
-        "served": 2.1716
+        "self": 2.0427,
+        "served": 2.1799
       },
       "Gasolio": {
-        "self": 2.1795,
-        "served": 2.3271
+        "self": 2.1824,
+        "served": 2.3384
       },
       "GPL": {
-        "self": 0.7976,
-        "served": 0.8016
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8796
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1993,
-        "reporting": 1775
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-01",
       "Benzina": {
-        "self": 2.039,
-        "served": 2.1785
+        "self": 2.0462,
+        "served": 2.1842
       },
       "Gasolio": {
-        "self": 2.18,
-        "served": 2.3279
+        "self": 2.1838,
+        "served": 2.3397
       },
       "GPL": {
-        "self": 0.7968,
-        "served": 0.8013
+        "self": null,
+        "served": 0.8852
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.8937
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1993,
-        "reporting": 1775
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-03",
       "Benzina": {
-        "self": 2.0563,
-        "served": 2.1956
+        "self": 2.0596,
+        "served": 2.1966
       },
       "Gasolio": {
-        "self": 2.1993,
-        "served": 2.3479
+        "self": 2.1972,
+        "served": 2.354
       },
       "GPL": {
-        "self": 0.7968,
-        "served": 0.8014
+        "self": null,
+        "served": 0.8852
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.9202
+        "self": 1.629,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-07",
       "Benzina": {
-        "self": 2.0718,
-        "served": 2.2102
+        "self": 2.0743,
+        "served": 2.2107
       },
       "Gasolio": {
-        "self": 2.2222,
-        "served": 2.3704
+        "self": 2.217,
+        "served": 2.3702
       },
       "GPL": {
-        "self": 0.797,
-        "served": 0.8019
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.9347
+        "self": 1.699,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1771
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-08",
       "Benzina": {
-        "self": 2.075,
-        "served": 2.2136
+        "self": 2.0798,
+        "served": 2.2151
       },
       "Gasolio": {
-        "self": 2.2233,
-        "served": 2.3718
+        "self": 2.2188,
+        "served": 2.3721
       },
       "GPL": {
-        "self": 0.8016,
-        "served": 0.8018
+        "self": null,
+        "served": 0.8912
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.9424
+        "self": 1.699,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1776
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-09",
       "Benzina": {
-        "self": 2.082,
-        "served": 2.2202
+        "self": 2.0875,
+        "served": 2.224
       },
       "Gasolio": {
-        "self": 2.2282,
-        "served": 2.3761
+        "self": 2.2248,
+        "served": 2.3792
       },
       "GPL": {
-        "self": 0.8016,
-        "served": 0.8019
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.9442
+        "self": 1.699,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1774
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-10",
       "Benzina": {
-        "self": 2.0924,
-        "served": 2.2304
+        "self": 2.0997,
+        "served": 2.2346
       },
       "Gasolio": {
-        "self": 2.2347,
-        "served": 2.3818
+        "self": 2.2342,
+        "served": 2.3866
       },
       "GPL": {
-        "self": 0.8016,
-        "served": 0.8021
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.839,
-        "served": 1.9442
+        "self": 1.799,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1774
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-11",
       "Benzina": {
-        "self": 2.1007,
-        "served": 2.2387
+        "self": 2.1093,
+        "served": 2.2435
       },
       "Gasolio": {
-        "self": 2.2416,
-        "served": 2.3891
+        "self": 2.2442,
+        "served": 2.3959
       },
       "GPL": {
-        "self": 0.8016,
-        "served": 0.8021
+        "self": null,
+        "served": 0.8912
       },
       "Metano": {
-        "self": 1.959,
-        "served": 1.9516
+        "self": 1.799,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-12",
       "Benzina": {
-        "self": 2.1154,
-        "served": 2.2527
+        "self": 2.1224,
+        "served": 2.2562
       },
       "Gasolio": {
-        "self": 2.2588,
-        "served": 2.406
+        "self": 2.2565,
+        "served": 2.4066
       },
       "GPL": {
-        "self": 0.8016,
-        "served": 0.802
+        "self": null,
+        "served": 0.8912
       },
       "Metano": {
-        "self": 1.959,
-        "served": 1.9571
+        "self": 1.799,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-13",
       "Benzina": {
-        "self": 2.1214,
-        "served": 2.2578
+        "self": 2.1263,
+        "served": 2.2606
       },
       "Gasolio": {
-        "self": 2.2663,
-        "served": 2.4123
+        "self": 2.2637,
+        "served": 2.413
       },
       "GPL": {
-        "self": 0.8018,
-        "served": 0.802
+        "self": null,
+        "served": 0.8912
       },
       "Metano": {
-        "self": 1.959,
-        "served": 1.9571
+        "self": 1.799,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-14",
       "Benzina": {
-        "self": 2.1225,
-        "served": 2.2598
+        "self": 2.1268,
+        "served": 2.2641
       },
       "Gasolio": {
-        "self": 2.2677,
-        "served": 2.4146
+        "self": 2.2645,
+        "served": 2.416
       },
       "GPL": {
-        "self": 0.8019,
-        "served": 0.8022
+        "self": null,
+        "served": 0.8912
       },
       "Metano": {
-        "self": 1.959,
-        "served": 1.9571
+        "self": 1.799,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-15",
       "Benzina": {
-        "self": 2.1393,
-        "served": 2.2769
+        "self": 2.1353,
+        "served": 2.2749
       },
       "Gasolio": {
-        "self": 2.284,
-        "served": 2.4308
+        "self": 2.2758,
+        "served": 2.4318
       },
       "GPL": {
-        "self": 0.8019,
-        "served": 0.8022
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 1.9731
+        "self": 1.799,
+        "served": null
       },
       "stations": {
-        "registered": 1997,
-        "reporting": 1776
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-16",
       "Benzina": {
-        "self": 2.1501,
-        "served": 2.2874
+        "self": 2.1487,
+        "served": 2.2877
       },
       "Gasolio": {
-        "self": 2.298,
-        "served": 2.4449
+        "self": 2.2917,
+        "served": 2.4457
       },
       "GPL": {
-        "self": 0.8019,
-        "served": 0.802
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 1.9836
+        "self": 1.799,
+        "served": null
       },
       "stations": {
-        "registered": 1997,
-        "reporting": 1772
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-17",
       "Benzina": {
         "self": 2.1596,
-        "served": 2.2965
+        "served": 2.2977
       },
       "Gasolio": {
-        "self": 2.3228,
-        "served": 2.4697
+        "self": 2.3095,
+        "served": 2.4591
       },
       "GPL": {
-        "self": 0.8023,
-        "served": 0.8021
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 1.9894
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-18",
       "Benzina": {
-        "self": 2.1646,
-        "served": 2.3018
+        "self": 2.1633,
+        "served": 2.3042
       },
       "Gasolio": {
-        "self": 2.3558,
-        "served": 2.5034
+        "self": 2.3319,
+        "served": 2.4872
       },
       "GPL": {
-        "self": 0.8027,
-        "served": 0.8019
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0057
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-19",
       "Benzina": {
-        "self": 2.1681,
-        "served": 2.3054
+        "self": 2.1666,
+        "served": 2.3036
       },
       "Gasolio": {
-        "self": 2.3815,
-        "served": 2.5272
+        "self": 2.375,
+        "served": 2.5259
       },
       "GPL": {
-        "self": 0.8027,
-        "served": 0.802
+        "self": null,
+        "served": 0.8852
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0129
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-20",
       "Benzina": {
-        "self": 2.1686,
-        "served": 2.3057
+        "self": 2.1678,
+        "served": 2.306
       },
       "Gasolio": {
-        "self": 2.3837,
-        "served": 2.5298
+        "self": 2.3773,
+        "served": 2.528
       },
       "GPL": {
-        "self": 0.8031,
-        "served": 0.8019
+        "self": null,
+        "served": 0.8852
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0129
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-21",
       "Benzina": {
-        "self": 2.1691,
-        "served": 2.3063
+        "self": 2.1674,
+        "served": 2.3095
       },
       "Gasolio": {
-        "self": 2.3849,
-        "served": 2.5311
+        "self": 2.3788,
+        "served": 2.5307
       },
       "GPL": {
-        "self": 0.8031,
-        "served": 0.8019
+        "self": null,
+        "served": 0.8852
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0129
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1774
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-22",
       "Benzina": {
-        "self": 2.1693,
-        "served": 2.3065
+        "self": 2.1663,
+        "served": 2.305
       },
       "Gasolio": {
-        "self": 2.3897,
-        "served": 2.5355
+        "self": 2.3819,
+        "served": 2.5307
       },
       "GPL": {
-        "self": 0.8031,
-        "served": 0.8018
+        "self": null,
+        "served": 0.8852
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0139
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1774
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-24",
       "Benzina": {
-        "self": 2.1693,
-        "served": 2.3068
+        "self": 2.1657,
+        "served": 2.3063
       },
       "Gasolio": {
-        "self": 2.3863,
-        "served": 2.5328
+        "self": 2.3831,
+        "served": 2.5346
       },
       "GPL": {
-        "self": 0.8031,
-        "served": 0.8014
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0122
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1776
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-25",
       "Benzina": {
-        "self": 2.169,
-        "served": 2.3065
+        "self": 2.1664,
+        "served": 2.3062
       },
       "Gasolio": {
-        "self": 2.3849,
-        "served": 2.5313
+        "self": 2.3839,
+        "served": 2.5347
       },
       "GPL": {
-        "self": 0.8031,
-        "served": 0.8008
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0143
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-26",
       "Benzina": {
-        "self": 2.1752,
-        "served": 2.3129
+        "self": 2.1721,
+        "served": 2.3104
       },
       "Gasolio": {
-        "self": 2.4064,
-        "served": 2.5506
+        "self": 2.4066,
+        "served": 2.5519
       },
       "GPL": {
-        "self": 0.8031,
-        "served": 0.8006
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0143
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-27",
       "Benzina": {
-        "self": 2.1771,
-        "served": 2.3145
+        "self": 2.1728,
+        "served": 2.3107
       },
       "Gasolio": {
-        "self": 2.4224,
-        "served": 2.5644
+        "self": 2.4343,
+        "served": 2.5827
       },
       "GPL": {
-        "self": 0.8031,
-        "served": 0.8005
+        "self": null,
+        "served": 0.8932
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0143
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1996,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-29",
       "Benzina": {
-        "self": 2.1422,
-        "served": 2.281
+        "self": 2.1325,
+        "served": 2.2612
       },
       "Gasolio": {
-        "self": 2.3673,
-        "served": 2.5156
+        "self": 2.3719,
+        "served": 2.5074
       },
       "GPL": {
-        "self": 0.8015,
-        "served": 0.8001
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0143
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1989,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-09-30",
       "Benzina": {
-        "self": 2.1365,
-        "served": 2.2762
+        "self": 2.1153,
+        "served": 2.2457
       },
       "Gasolio": {
-        "self": 2.359,
-        "served": 2.5086
+        "self": 2.3601,
+        "served": 2.4977
       },
       "GPL": {
-        "self": 0.8012,
-        "served": 0.8
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0159
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1989,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-01",
       "Benzina": {
-        "self": 2.1079,
-        "served": 2.2556
+        "self": 2.0841,
+        "served": 2.2179
       },
       "Gasolio": {
-        "self": 2.3295,
-        "served": 2.4861
+        "self": 2.3163,
+        "served": 2.461
       },
       "GPL": {
-        "self": 0.8006,
-        "served": 0.7995
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0417
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1989,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-02",
       "Benzina": {
-        "self": 2.0757,
-        "served": 2.2209
+        "self": 2.0575,
+        "served": 2.1995
       },
       "Gasolio": {
-        "self": 2.2934,
-        "served": 2.4478
+        "self": 2.293,
+        "served": 2.4457
       },
       "GPL": {
-        "self": 0.8006,
-        "served": 0.7994
+        "self": null,
+        "served": 0.8872
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0225
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1986,
-        "reporting": 1777
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-03",
       "Benzina": {
-        "self": 2.0667,
-        "served": 2.2117
+        "self": 2.0548,
+        "served": 2.1956
       },
       "Gasolio": {
-        "self": 2.2831,
-        "served": 2.4366
+        "self": 2.2858,
+        "served": 2.4363
       },
       "GPL": {
-        "self": 0.7998,
-        "served": 0.799
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0415
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1987,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-04",
       "Benzina": {
-        "self": 2.0634,
-        "served": 2.208
+        "self": 2.0516,
+        "served": 2.1918
       },
       "Gasolio": {
-        "self": 2.2789,
-        "served": 2.4322
+        "self": 2.282,
+        "served": 2.4331
       },
       "GPL": {
-        "self": 0.799,
-        "served": 0.7994
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0373
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1987,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-07",
       "Benzina": {
-        "self": 2.0495,
-        "served": 2.1936
+        "self": 2.0471,
+        "served": 2.1796
       },
       "Gasolio": {
-        "self": 2.2919,
-        "served": 2.443
+        "self": 2.2995,
+        "served": 2.4547
       },
       "GPL": {
-        "self": 0.7992,
-        "served": 0.8
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0377
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1986,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-08",
       "Benzina": {
-        "self": 2.0466,
-        "served": 2.1909
+        "self": 2.0447,
+        "served": 2.1754
       },
       "Gasolio": {
-        "self": 2.2867,
-        "served": 2.4381
+        "self": 2.3047,
+        "served": 2.457
       },
       "GPL": {
-        "self": 0.8008,
-        "served": 0.8063
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0377
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1986,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-09",
       "Benzina": {
-        "self": 2.0447,
-        "served": 2.1889
+        "self": 2.044,
+        "served": 2.1721
       },
       "Gasolio": {
-        "self": 2.2822,
-        "served": 2.4337
+        "self": 2.2949,
+        "served": 2.4427
       },
       "GPL": {
-        "self": 0.8064,
-        "served": 0.8081
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0398
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1986,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-10",
       "Benzina": {
-        "self": 2.0455,
-        "served": 2.1898
+        "self": 2.0436,
+        "served": 2.1713
       },
       "Gasolio": {
-        "self": 2.282,
-        "served": 2.4335
+        "self": 2.2914,
+        "served": 2.436
       },
       "GPL": {
-        "self": 0.8064,
-        "served": 0.81
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0398
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1986,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-11",
       "Benzina": {
-        "self": 2.0451,
-        "served": 2.189
+        "self": 2.0429,
+        "served": 2.173
       },
       "Gasolio": {
-        "self": 2.281,
-        "served": 2.4325
+        "self": 2.291,
+        "served": 2.4374
       },
       "GPL": {
-        "self": 0.8064,
-        "served": 0.8111
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0398
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1986,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 69
       }
     },
     {
       "date": "2026-10-13",
       "Benzina": {
-        "self": 2.0447,
-        "served": 2.1887
+        "self": 2.0399,
+        "served": 2.1677
       },
       "Gasolio": {
-        "self": 2.281,
-        "served": 2.4316
+        "self": 2.2825,
+        "served": 2.4289
       },
       "GPL": {
-        "self": 0.8064,
-        "served": 0.8113
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0711
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1986,
-        "reporting": 1775
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-10-16",
       "Benzina": {
-        "self": 2.0421,
-        "served": 2.1852
+        "self": 2.0364,
+        "served": 2.1688
       },
       "Gasolio": {
-        "self": 2.2883,
-        "served": 2.4394
+        "self": 2.2867,
+        "served": 2.4282
       },
       "GPL": {
-        "self": 0.8092,
-        "served": 0.8157
+        "self": null,
+        "served": 0.8892
       },
       "Metano": {
-        "self": 1.959,
-        "served": 2.0914
+        "self": 1.899,
+        "served": null
       },
       "stations": {
-        "registered": 1984,
-        "reporting": 1773
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-11-02",
       "Benzina": {
-        "self": 2.0241,
-        "served": 2.1662
+        "self": 2.0204,
+        "served": 2.1433
       },
       "Gasolio": {
-        "self": 2.2841,
-        "served": 2.4347
+        "self": 2.263,
+        "served": 2.4048
       },
       "GPL": {
-        "self": 0.8122,
-        "served": 0.8182
+        "self": null,
+        "served": 0.9052
       },
       "Metano": {
-        "self": 2.249,
-        "served": 2.1651
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1985,
-        "reporting": 1778
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-11-04",
       "Benzina": {
-        "self": 2.0191,
-        "served": 2.162
+        "self": 2.0181,
+        "served": 2.1412
       },
       "Gasolio": {
-        "self": 2.279,
-        "served": 2.4304
+        "self": 2.2612,
+        "served": 2.4039
       },
       "GPL": {
-        "self": 0.8162,
-        "served": 0.8214
+        "self": null,
+        "served": 0.9152
       },
       "Metano": {
-        "self": 2.249,
-        "served": 2.2257
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1986,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-11-05",
       "Benzina": {
-        "self": 2.0167,
-        "served": 2.1598
+        "self": 2.0159,
+        "served": 2.1381
       },
       "Gasolio": {
-        "self": 2.2745,
-        "served": 2.4264
+        "self": 2.2619,
+        "served": 2.4039
       },
       "GPL": {
-        "self": 0.8229,
-        "served": 0.8279
+        "self": null,
+        "served": 0.9172
       },
       "Metano": {
-        "self": 2.249,
-        "served": 2.2444
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1987,
-        "reporting": 1779
+        "registered": 85,
+        "reporting": 70
       }
     },
     {
       "date": "2026-11-07",
       "Benzina": {
-        "self": 2.0124,
-        "served": 2.1552
+        "self": 2.0125,
+        "served": 2.137
       },
       "Gasolio": {
-        "self": 2.2662,
-        "served": 2.418
+        "self": 2.2558,
+        "served": 2.4027
       },
       "GPL": {
-        "self": 0.8214,
-        "served": 0.8461
+        "self": null,
+        "served": 0.9172
       },
       "Metano": {
-        "self": 2.249,
-        "served": 2.2549
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1990,
-        "reporting": 1782
+        "registered": 86,
+        "reporting": 71
       }
     },
     {
       "date": "2026-11-08",
       "Benzina": {
-        "self": 2.0119,
-        "served": 2.1545
+        "self": 2.0123,
+        "served": 2.1398
       },
       "Gasolio": {
-        "self": 2.2646,
-        "served": 2.4165
+        "self": 2.2549,
+        "served": 2.4037
       },
       "GPL": {
-        "self": 0.829,
-        "served": 0.8483
+        "self": null,
+        "served": 0.9172
       },
       "Metano": {
-        "self": 2.249,
-        "served": 2.2549
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1990,
-        "reporting": 1781
+        "registered": 86,
+        "reporting": 70
       }
     },
     {
       "date": "2026-11-14",
       "Benzina": {
-        "self": 1.9755,
-        "served": 2.1204
+        "self": 1.9789,
+        "served": 2.1145
       },
       "Gasolio": {
-        "self": 2.2503,
-        "served": 2.4017
+        "self": 2.2501,
+        "served": 2.4058
       },
       "GPL": {
-        "self": 0.844,
-        "served": 0.8645
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2646
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1990,
-        "reporting": 1781
+        "registered": 86,
+        "reporting": 71
       }
     },
     {
       "date": "2026-11-15",
       "Benzina": {
-        "self": 1.9733,
-        "served": 2.1181
+        "self": 1.9797,
+        "served": 2.1129
       },
       "Gasolio": {
-        "self": 2.249,
-        "served": 2.4003
+        "self": 2.2494,
+        "served": 2.4058
       },
       "GPL": {
-        "self": 0.844,
-        "served": 0.8646
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2646
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1990,
-        "reporting": 1781
+        "registered": 86,
+        "reporting": 71
       }
     },
     {
       "date": "2026-11-16",
       "Benzina": {
-        "self": 1.9725,
-        "served": 2.1169
+        "self": 1.9786,
+        "served": 2.1122
       },
       "Gasolio": {
-        "self": 2.248,
-        "served": 2.3993
+        "self": 2.2488,
+        "served": 2.4058
       },
       "GPL": {
-        "self": 0.844,
-        "served": 0.8646
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2646
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1990,
-        "reporting": 1781
+        "registered": 86,
+        "reporting": 71
       }
     },
     {
       "date": "2026-11-18",
       "Benzina": {
-        "self": 1.9647,
-        "served": 2.1088
+        "self": 1.9704,
+        "served": 2.1045
       },
       "Gasolio": {
-        "self": 2.2438,
-        "served": 2.3949
+        "self": 2.2436,
+        "served": 2.4001
       },
       "GPL": {
-        "self": 0.844,
-        "served": 0.8652
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2605
+        "self": 1.999,
+        "served": null
       },
       "stations": {
-        "registered": 1989,
-        "reporting": 1780
+        "registered": 86,
+        "reporting": 71
       }
     },
     {
       "date": "2026-11-19",
       "Benzina": {
-        "self": 1.9609,
-        "served": 2.1052
+        "self": 1.9689,
+        "served": 2.1031
       },
       "Gasolio": {
-        "self": 2.2419,
-        "served": 2.3931
+        "self": 2.2423,
+        "served": 2.3988
       },
       "GPL": {
-        "self": 0.8435,
-        "served": 0.8656
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2639
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1991,
-        "reporting": 1782
+        "registered": 87,
+        "reporting": 72
       }
     },
     {
       "date": "2026-11-20",
       "Benzina": {
-        "self": 1.9584,
-        "served": 2.1022
+        "self": 1.9657,
+        "served": 2.1002
       },
       "Gasolio": {
-        "self": 2.2387,
-        "served": 2.3896
+        "self": 2.2403,
+        "served": 2.3981
       },
       "GPL": {
-        "self": 0.8435,
-        "served": 0.8673
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.266
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1992,
-        "reporting": 1783
+        "registered": 87,
+        "reporting": 72
       }
     },
     {
       "date": "2026-11-22",
       "Benzina": {
-        "self": 1.9556,
-        "served": 2.0997
+        "self": 1.9641,
+        "served": 2.0988
       },
       "Gasolio": {
-        "self": 2.238,
-        "served": 2.3888
+        "self": 2.2392,
+        "served": 2.3968
       },
       "GPL": {
-        "self": 0.8435,
-        "served": 0.8682
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2681
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1990,
-        "reporting": 1781
+        "registered": 87,
+        "reporting": 72
       }
     },
     {
       "date": "2026-11-23",
       "Benzina": {
-        "self": 1.955,
-        "served": 2.099
+        "self": 1.9633,
+        "served": 2.0974
       },
       "Gasolio": {
-        "self": 2.2377,
-        "served": 2.3886
+        "self": 2.2392,
+        "served": 2.3968
       },
       "GPL": {
-        "self": 0.8435,
-        "served": 0.8687
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2681
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1990,
-        "reporting": 1781
+        "registered": 87,
+        "reporting": 72
       }
     },
     {
       "date": "2026-11-25",
       "Benzina": {
-        "self": 1.9477,
-        "served": 2.0915
+        "self": 1.9599,
+        "served": 2.0929
       },
       "Gasolio": {
-        "self": 2.2344,
-        "served": 2.3853
+        "self": 2.2371,
+        "served": 2.3952
       },
       "GPL": {
-        "self": 0.8435,
-        "served": 0.8695
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2681
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1991,
-        "reporting": 1782
+        "registered": 87,
+        "reporting": 72
       }
     },
     {
       "date": "2026-11-26",
       "Benzina": {
-        "self": 1.9438,
-        "served": 2.0876
+        "self": 1.9565,
+        "served": 2.0915
       },
       "Gasolio": {
-        "self": 2.2324,
-        "served": 2.3833
+        "self": 2.2359,
+        "served": 2.3949
       },
       "GPL": {
-        "self": 0.8435,
-        "served": 0.8696
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2772
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1992,
-        "reporting": 1783
+        "registered": 87,
+        "reporting": 72
       }
     },
     {
       "date": "2026-11-27",
       "Benzina": {
-        "self": 1.9391,
-        "served": 2.0822
+        "self": 1.9526,
+        "served": 2.0847
       },
       "Gasolio": {
-        "self": 2.2306,
-        "served": 2.3813
+        "self": 2.236,
+        "served": 2.3944
       },
       "GPL": {
-        "self": 0.8435,
-        "served": 0.8696
+        "self": null,
+        "served": 0.9372
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2737
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1994,
-        "reporting": 1785
+        "registered": 88,
+        "reporting": 73
       }
     },
     {
       "date": "2026-11-29",
       "Benzina": {
-        "self": 1.9327,
-        "served": 2.0763
+        "self": 1.9463,
+        "served": 2.0755
       },
       "Gasolio": {
-        "self": 2.2256,
-        "served": 2.3763
+        "self": 2.2335,
+        "served": 2.39
       },
       "GPL": {
-        "self": 0.8448,
-        "served": 0.8704
+        "self": null,
+        "served": 0.9422
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2737
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1785
+        "registered": 88,
+        "reporting": 73
       }
     },
     {
       "date": "2026-11-30",
       "Benzina": {
-        "self": 1.932,
-        "served": 2.0753
+        "self": 1.9455,
+        "served": 2.0741
       },
       "Gasolio": {
-        "self": 2.2251,
-        "served": 2.3755
+        "self": 2.2327,
+        "served": 2.3889
       },
       "GPL": {
-        "self": 0.8448,
-        "served": 0.8704
+        "self": null,
+        "served": 0.9422
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2737
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1995,
-        "reporting": 1785
+        "registered": 88,
+        "reporting": 73
       }
     },
     {
       "date": "2026-12-03",
       "Benzina": {
-        "self": 1.9176,
-        "served": 2.062
+        "self": 1.9343,
+        "served": 2.0608
       },
       "Gasolio": {
-        "self": 2.2171,
-        "served": 2.3688
+        "self": 2.2221,
+        "served": 2.3766
       },
       "GPL": {
-        "self": 0.8444,
-        "served": 0.8682
+        "self": null,
+        "served": 0.9442
       },
       "Metano": {
-        "self": 2.199,
-        "served": 2.2794
+        "self": 2.019,
+        "served": null
       },
       "stations": {
-        "registered": 1997,
-        "reporting": 1787
+        "registered": 88,
+        "reporting": 73
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "Benzina": {
+        "self": 1.9285,
+        "served": 2.0573
+      },
+      "Gasolio": {
+        "self": 2.2189,
+        "served": 2.3742
+      },
+      "GPL": {
+        "self": null,
+        "served": 0.9442
+      },
+      "Metano": {
+        "self": 2.019,
+        "served": null
+      },
+      "stations": {
+        "registered": 88,
+        "reporting": 73
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "Benzina": {
+        "self": 1.927,
+        "served": 2.0548
+      },
+      "Gasolio": {
+        "self": 2.2167,
+        "served": 2.3707
+      },
+      "GPL": {
+        "self": null,
+        "served": 0.9442
+      },
+      "Metano": {
+        "self": 2.019,
+        "served": null
+      },
+      "stations": {
+        "registered": 88,
+        "reporting": 73
       }
     }
   ],
   "latest": {
-    "date": "2026-12-03",
+    "date": "2026-12-07",
     "Benzina": {
-      "self": 1.9176,
-      "served": 2.062
+      "self": 1.927,
+      "served": 2.0548
     },
     "Gasolio": {
-      "self": 2.2171,
-      "served": 2.3688
+      "self": 2.2167,
+      "served": 2.3707
     },
     "GPL": {
-      "self": 0.8444,
-      "served": 0.8682
+      "self": null,
+      "served": 0.9442
     },
     "Metano": {
-      "self": 2.199,
-      "served": 2.2794
+      "self": 2.019,
+      "served": null
     },
     "stations": {
-      "registered": 1997,
-      "reporting": 1787
+      "registered": 88,
+      "reporting": 73
     }
   },
   "previous": {
-    "date": "2026-11-30",
+    "date": "2026-12-05",
     "Benzina": {
-      "self": 1.932,
-      "served": 2.0753
+      "self": 1.9285,
+      "served": 2.0573
     },
     "Gasolio": {
-      "self": 2.2251,
-      "served": 2.3755
+      "self": 2.2189,
+      "served": 2.3742
     },
     "GPL": {
-      "self": 0.8448,
-      "served": 0.8704
+      "self": null,
+      "served": 0.9442
     },
     "Metano": {
-      "self": 2.199,
-      "served": 2.2737
+      "self": 2.019,
+      "served": null
     },
     "stations": {
-      "registered": 1995,
-      "reporting": 1785
+      "registered": 88,
+      "reporting": 73
     }
   },
   "weekly": [
@@ -2172,186 +2218,195 @@
       "week": "2026-W30",
       "week_start": "2026-07-20",
       "days_counted": 6,
-      "Benzina": 1.9864,
-      "Gasolio": 2.2088,
-      "GPL": 0.7964,
-      "Metano": 1.8057
+      "Benzina": 1.9911,
+      "Gasolio": 2.1854,
+      "GPL": null,
+      "Metano": 1.559
     },
     {
       "week": "2026-W31",
       "week_start": "2026-07-27",
       "days_counted": 7,
-      "Benzina": 2.0081,
-      "Gasolio": 2.1728,
-      "GPL": 0.7969,
-      "Metano": 1.839
+      "Benzina": 2.0207,
+      "Gasolio": 2.1457,
+      "GPL": null,
+      "Metano": 1.559
     },
     {
       "week": "2026-W32",
       "week_start": "2026-08-03",
       "days_counted": 7,
-      "Benzina": 2.0081,
-      "Gasolio": 2.1435,
-      "GPL": 0.7966,
-      "Metano": 1.839
+      "Benzina": 2.0278,
+      "Gasolio": 2.1308,
+      "GPL": null,
+      "Metano": 1.5761
     },
     {
       "week": "2026-W33",
       "week_start": "2026-08-10",
       "days_counted": 7,
-      "Benzina": 2.0038,
-      "Gasolio": 2.1341,
-      "GPL": 0.7976,
-      "Metano": 1.839
+      "Benzina": 2.0221,
+      "Gasolio": 2.1315,
+      "GPL": null,
+      "Metano": 1.599
     },
     {
       "week": "2026-W34",
       "week_start": "2026-08-17",
       "days_counted": 5,
-      "Benzina": 2.0149,
-      "Gasolio": 2.1601,
-      "GPL": 0.7979,
-      "Metano": 1.839
+      "Benzina": 2.0289,
+      "Gasolio": 2.1614,
+      "GPL": null,
+      "Metano": 1.617
     },
     {
       "week": "2026-W35",
       "week_start": "2026-08-24",
       "days_counted": 5,
-      "Benzina": 2.0296,
-      "Gasolio": 2.1806,
-      "GPL": 0.7975,
-      "Metano": 1.839
+      "Benzina": 2.0421,
+      "Gasolio": 2.1822,
+      "GPL": null,
+      "Metano": 1.629
     },
     {
       "week": "2026-W36",
       "week_start": "2026-08-31",
       "days_counted": 3,
-      "Benzina": 2.0426,
-      "Gasolio": 2.1863,
-      "GPL": 0.7971,
-      "Metano": 1.839
+      "Benzina": 2.0495,
+      "Gasolio": 2.1878,
+      "GPL": null,
+      "Metano": 1.629
     },
     {
       "week": "2026-W37",
       "week_start": "2026-09-07",
       "days_counted": 7,
-      "Benzina": 2.0941,
-      "Gasolio": 2.2393,
-      "GPL": 0.801,
-      "Metano": 1.8904
+      "Benzina": 2.0999,
+      "Gasolio": 2.237,
+      "GPL": null,
+      "Metano": 1.7561
     },
     {
       "week": "2026-W38",
       "week_start": "2026-09-14",
       "days_counted": 7,
-      "Benzina": 2.1533,
-      "Gasolio": 2.3276,
-      "GPL": 0.8024,
-      "Metano": 1.959
+      "Benzina": 2.1526,
+      "Gasolio": 2.318,
+      "GPL": null,
+      "Metano": 1.8561
     },
     {
       "week": "2026-W39",
       "week_start": "2026-09-21",
       "days_counted": 6,
-      "Benzina": 2.1715,
-      "Gasolio": 2.3958,
-      "GPL": 0.8031,
-      "Metano": 1.959
+      "Benzina": 2.1684,
+      "Gasolio": 2.3948,
+      "GPL": null,
+      "Metano": 1.899
     },
     {
       "week": "2026-W40",
       "week_start": "2026-09-28",
       "days_counted": 6,
-      "Benzina": 2.0987,
-      "Gasolio": 2.3185,
-      "GPL": 0.8004,
-      "Metano": 1.959
+      "Benzina": 2.0826,
+      "Gasolio": 2.3182,
+      "GPL": null,
+      "Metano": 1.899
     },
     {
       "week": "2026-W41",
       "week_start": "2026-10-05",
       "days_counted": 5,
-      "Benzina": 2.0463,
-      "Gasolio": 2.2848,
-      "GPL": 0.8038,
-      "Metano": 1.959
+      "Benzina": 2.0445,
+      "Gasolio": 2.2963,
+      "GPL": null,
+      "Metano": 1.899
     },
     {
       "week": "2026-W42",
       "week_start": "2026-10-12",
       "days_counted": 2,
-      "Benzina": 2.0434,
-      "Gasolio": 2.2847,
-      "GPL": 0.8078,
-      "Metano": 1.959
+      "Benzina": 2.0381,
+      "Gasolio": 2.2846,
+      "GPL": null,
+      "Metano": 1.899
     },
     {
       "week": "2026-W45",
       "week_start": "2026-11-02",
       "days_counted": 5,
-      "Benzina": 2.0168,
-      "Gasolio": 2.2737,
-      "GPL": 0.8203,
-      "Metano": 2.249
+      "Benzina": 2.0158,
+      "Gasolio": 2.2594,
+      "GPL": null,
+      "Metano": 1.999
     },
     {
       "week": "2026-W46",
       "week_start": "2026-11-09",
       "days_counted": 2,
-      "Benzina": 1.9744,
-      "Gasolio": 2.2496,
-      "GPL": 0.844,
-      "Metano": 2.199
+      "Benzina": 1.9793,
+      "Gasolio": 2.2498,
+      "GPL": null,
+      "Metano": 1.999
     },
     {
       "week": "2026-W47",
       "week_start": "2026-11-16",
       "days_counted": 5,
-      "Benzina": 1.9624,
-      "Gasolio": 2.2421,
-      "GPL": 0.8437,
-      "Metano": 2.199
+      "Benzina": 1.9695,
+      "Gasolio": 2.2428,
+      "GPL": null,
+      "Metano": 2.011
     },
     {
       "week": "2026-W48",
       "week_start": "2026-11-23",
       "days_counted": 5,
-      "Benzina": 1.9437,
-      "Gasolio": 2.2321,
-      "GPL": 0.8438,
-      "Metano": 2.199
+      "Benzina": 1.9557,
+      "Gasolio": 2.2363,
+      "GPL": null,
+      "Metano": 2.019
     },
     {
       "week": "2026-W49",
       "week_start": "2026-11-30",
-      "days_counted": 2,
-      "Benzina": 1.9248,
-      "Gasolio": 2.2211,
-      "GPL": 0.8446,
-      "Metano": 2.199
+      "days_counted": 3,
+      "Benzina": 1.9361,
+      "Gasolio": 2.2246,
+      "GPL": null,
+      "Metano": 2.019
+    },
+    {
+      "week": "2026-W50",
+      "week_start": "2026-12-07",
+      "days_counted": 1,
+      "Benzina": 1.927,
+      "Gasolio": 2.2167,
+      "GPL": null,
+      "Metano": 2.019
     }
   ],
   "national_latest": {
-    "date": "2026-12-03",
+    "date": "2026-12-07",
     "Benzina": {
-      "self": 1.9206,
-      "served": 2.0627
+      "self": 1.9118,
+      "served": 2.0542
     },
     "Gasolio": {
-      "self": 2.2087,
-      "served": 2.3602
+      "self": 2.2017,
+      "served": 2.3534
     },
     "GPL": {
-      "self": 0.8347,
-      "served": 0.8486
+      "self": 0.8349,
+      "served": 0.8478
     },
     "Metano": {
-      "self": 2.1168,
-      "served": 2.1543
+      "self": 2.1202,
+      "served": 2.156
     },
     "stations": {
-      "registered": 23997,
-      "reporting": 21632
+      "registered": 24006,
+      "reporting": 21624
     }
   },
   "national_weekly": [
@@ -2511,12 +2566,21 @@
     {
       "week": "2026-W49",
       "week_start": "2026-11-30",
-      "days_counted": 2,
-      "Benzina": 1.9268,
-      "Gasolio": 2.2119,
-      "GPL": 0.8345,
-      "Metano": 2.116
+      "days_counted": 3,
+      "Benzina": 1.9228,
+      "Gasolio": 2.2094,
+      "GPL": 0.8346,
+      "Metano": 2.1173
+    },
+    {
+      "week": "2026-W50",
+      "week_start": "2026-12-07",
+      "days_counted": 1,
+      "Benzina": 1.9118,
+      "Gasolio": 2.2017,
+      "GPL": 0.8349,
+      "Metano": 2.1202
     }
   ],
-  "generated_at": "2026-12-04T18:14:43.285020+00:00"
+  "generated_at": "2026-12-08T17:07:51.240453+00:00"
 }
