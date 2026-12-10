@@ -1,0 +1,11 @@
+Today's Fuel Dashboard spotlight is on Abruzzo — and the standout number is metano. Since late July, metano prices in the region have climbed 50%, compared to a 41% rise nationally. That's the sharpest regional-vs-national gap in the whole tracked dataset, even though Abruzzo's metano price has actually caught back up to sit just a shade below the national average today.
+
+Fuel Dashboard is a self-updating site that tracks fuel prices across all of Italy, down to the region, province, municipality, and individual brand/operator level, with a different region spotlighted automatically every day. Every piece of it — the data pull, the trend analysis, the region rotation, even the written report you'd find behind this post — runs on an unattended daily pipeline, with no manual spreadsheet work involved.
+
+That's the part I actually want to make the case for: this entire project runs on tools like Claude Code instead of a hand-maintained Excel sheet. A spreadsheet needs someone to open it, paste in new numbers, and redraw the chart. This pipeline reads the raw government price feed, computes the trend, picks today's region, writes the analysis, and redeploys the live site — on its own, every morning. If you're still updating a tracker by hand, it's worth asking whether an agent could be doing that work for you instead.
+
+Check out the live dashboard at https://adeo-blip.github.io/fuel-price-italy/ — switch the scope to your own region or favorite brand and see how prices have moved.
+
+#FuelPrices #Italy #DataVisualization #BuildInPublic #ClaudeCode #AI #Automation
+
+Adeo Patapo · adeopatapo@gmail.com
