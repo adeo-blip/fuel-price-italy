@@ -1,0 +1,11 @@
+Today's Fuel Dashboard spotlight is on Basilicata — and the standout number is GPL. Over just the last three tracked weeks, the region's self-service LPG price jumped 4.9%, while the national average barely moved (+0.5%). Meanwhile Basilicata's Metano price has been frozen at €2.199/kg for six straight weeks even as the rest of Italy keeps climbing.
+
+Fuel Dashboard is a self-updating site that tracks fuel prices across all of Italy, down to the region, province, municipality, and individual brand/operator level, with a different region spotlighted automatically every day. Every piece of it — the data pull, the trend analysis, the region rotation, even the written report behind this post — runs on an unattended daily pipeline, with no manual spreadsheet work involved.
+
+That's the part worth making the case for: this entire project runs on tools like Claude Code instead of a hand-maintained Excel sheet. A spreadsheet needs someone to open it, paste in new numbers, and redraw the chart by hand. This pipeline reads the raw government price feed, computes the trend, picks today's region, writes the analysis, and redeploys the live site — on its own, every morning. If you're still updating a tracker by hand, it's worth asking whether an agent could be doing that work for you instead.
+
+Check out the live dashboard at https://adeo-blip.github.io/fuel-price-italy/ — switch the scope to your own region or favorite brand and see how prices have moved.
+
+#FuelPrices #Italy #DataVisualization #BuildInPublic #ClaudeCode #AI #Automation
+
+Adeo Patapo · adeopatapo@gmail.com
