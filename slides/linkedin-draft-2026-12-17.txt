@@ -1,0 +1,9 @@
+Today's region in the Fuel Dashboard spotlight is Liguria, and the most striking finding is Metano: its weekly average has climbed from €1.429 to €2.219 since the week of 20 July, up 55.3% against 41.7% nationally. Meanwhile Gasolio ended at €2.1771, essentially the same as in July (€2.1768), and Benzina is back under €1.90 at €1.8997 after peaking at €2.1802 in late September.
+
+Fuel Dashboard is a live, interactive view of Italian fuel prices built on the official MIMIT data. Every day it updates itself, picks a new region, and writes a full regional report, with no manual work. Explore it here: https://adeo-blip.github.io/fuel-price-italy/
+
+I built it with Claude Code, and this is the case for using AI tools instead of a manual Excel sheet: the data download, the trend analysis, the charts and even the commentary regenerate automatically, so nothing goes stale. A spreadsheet only tells you the truth on the day someone last updated it.
+
+#FuelPrices #Italy #AI #ClaudeCode #DataAnalytics #Automation
+
+Adeo Patapo · adeopatapo@gmail.com
