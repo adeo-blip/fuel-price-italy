@@ -1,0 +1,11 @@
+Region of the day: Marche. The most interesting fuel finding is methane, up 46.2% in the weekly averages between late July and mid December (1.4581 to 2.1324), against +41.5% nationally. Marche went from 0.0418 below the national average to 0.0105 above it.
+
+Meanwhile petrol is down 3.6% over the same tracked weeks and sits at 1.8812 €/L self-service, just under the national 1.8883. Diesel has ended almost exactly where it started (+0.7%) after a September spike.
+
+This comes from Fuel Dashboard, a self-updating interactive dashboard and report on Italian fuel prices. Every day an unattended pipeline downloads the data, recomputes the trends, picks a region, writes the report and publishes it, all built with Claude Code. No manual Excel sheet, no copy-paste, no stale numbers.
+
+If you still maintain a spreadsheet by hand, this is the case for letting AI tools build the pipeline instead. Explore the live dashboard: https://adeo-blip.github.io/fuel-price-italy/
+
+#AI #ClaudeCode #DataAnalytics #Automation #FuelPrices #Dashboard
+
+Adeo Patapo · adeopatapo@gmail.com

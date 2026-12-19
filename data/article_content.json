@@ -1,64 +1,64 @@
 {
-  "title": "Liguria's Metano Has Climbed 55% While Petrol Quietly Slid Back Below €1.90",
-  "dek": "A week-by-week reading of Liguria's four fuels shows natural gas running far ahead of the national curve, while Gasolio ends exactly where it started in July.",
+  "title": "Marche's Methane Surge: +46% Since July While Petrol Quietly Slides",
+  "dek": "Four fuels, 20 tracked weeks, and one region where compressed natural gas has gone from bargain to above-average.",
   "executive_summary": [
-    "On 16 December 2026, self-service Benzina in Liguria averaged €1.8997 per litre, down €0.0123 (-0.64%) from the previous reading on 10 December and just €0.0067 above the national €1.893. Gasolio stood at €2.1771 (down €0.0196, -0.89%), against €2.1743 nationally. GPL held at €0.918 and Metano at €2.219, both unchanged from the previous reading. Of 540 registered stations in the region, 492 reported prices.",
-    "Zoom out to the weekly data and the story is Metano. Since the week of 20 July, Liguria's average has gone from €1.429 to €2.219, a rise of 55.3%, against 41.7% nationally (€1.4999 to €2.1256). Benzina has fallen 4.5% over the same span (national: 4.2%) after peaking in week 39 at €2.1802, while Gasolio ended the tracked period at essentially the level it began: €2.1768 in week 30, €2.1771 now. Within the tracked history, which starts on 2026-07-21, Metano is the clear outlier."
+    "On the latest reading (18 December 2026), self-service petrol in Marche averages 1.8812 €/L and diesel 2.1638 €/L, both a touch under the national averages of 1.8883 and 2.1666. LPG sits at 0.9590 €/L, well above the national 0.8341, and methane at 2.1324, slightly above the national 2.1182. Of the 777 stations registered in the region, 724 reported prices.",
+    "Zoom out to the weekly data and the story changes. Between the week of 20 July (W30) and the week of 14 December (W51), Marche's methane price rose from 1.4581 to 2.1324, a 46.2% jump that outpaced the national 41.5% and flipped the region from 0.0418 below the national average to 0.0105 above it. Petrol, by contrast, is down 3.6% over the same span, and diesel has barely moved (+0.7%) after a September spike."
   ],
   "fuel_sections": [
     {
       "fuel": "Benzina",
-      "heading": "Benzina: back under €1.90 after the September spike",
+      "heading": "Petrol: a steady glide back below 1.89",
       "paragraphs": [
-        "Self-service petrol in Liguria averaged €1.8997 per litre on 16 December, a drop of €0.0123 (-0.64%) from the previous reading of €1.912 on 10 December. The national self-service average was €1.893, so Liguria sits €0.0067 (0.4%) above the Italian figure, a very thin premium. Full-service petrol in the region averaged €2.0621, against €2.0365 nationally.",
-        "The weekly series shows a clear arc. Liguria opened the tracked period at €1.9885 in week 30, climbed to a peak of €2.1802 in week 39 (week starting 21 September), then retreated for most of the autumn. The latest reading is 12.9% below that peak and 4.5% below the July starting point, compared with 12.6% and 4.2% nationally. The regional curve has tracked the national one remarkably closely, always within about two cents per litre in the weekly averages."
+        "Self-service petrol in Marche averaged 1.8812 €/L on 18 December, down 0.0060 from the previous reading of 1.8872 (-0.32%). That is 0.0071 below the national self-service average of 1.8883. The served price is 2.0499 €/L, so the full-service premium in the region is 0.1687 €/L.",
+        "Petrol peaked in the week of 21 September (W39) at 2.1473 €/L and has fallen to 1.8842 in the week of 14 December (W51), a 12.2% retreat. Across the whole tracked period (W30 to W51) Marche is down 3.6% (1.9544 to 1.8842), while Italy as a whole is down 4.3% (1.9756 to 1.8906). Marche has stayed below the national average in every one of the 20 tracked weeks, but the gap has narrowed from 0.0212 to 0.0064 €/L."
       ]
     },
     {
       "fuel": "Gasolio",
-      "heading": "Gasolio: a full round trip back to July's price",
+      "heading": "Diesel: round trip through a September spike",
       "paragraphs": [
-        "Diesel averaged €2.1771 per litre self-service in Liguria on 16 December, down €0.0196 (-0.89%) from €2.1967 on 10 December, the biggest daily move of the four fuels. Nationally the figure was €2.1743, leaving Liguria €0.0028 higher. Served diesel averaged €2.349 regionally.",
-        "Over the weekly data diesel has gone up and come all the way back down. It started at €2.1768 in week 30, dipped to €2.1147 in week 33, then rose to €2.3865 in week 39, the same peak week as petrol. The latest reading is 8.8% below that peak and effectively flat on July (+0.01%), mirroring the national picture (-0.02%). Anyone who filled up a diesel car in Liguria in July and today is paying the same."
+        "Diesel self-service stood at 2.1638 €/L in Marche on 18 December, 0.0058 lower than the previous reading of 2.1696 (-0.27%). The national average is 2.1666, so the region sits 0.0028 below it. Served diesel is 2.3336 €/L.",
+        "The diesel curve is the most dramatic in the series: from 2.1524 in W30 it climbed to 2.3496 in W39 (week of 21 September), then slid to 2.1667 in W51, a 7.8% fall from the peak. The net change over the tracked weeks is just +0.7% for Marche against -0.2% nationally, so diesel in Marche has ended almost exactly where it started, while the national figure is slightly lower. The gap to the national average has shrunk from 0.0223 below in W30 to 0.0037 below in W51."
       ]
     },
     {
       "fuel": "GPL",
-      "heading": "GPL: a step-wise climb, now holding at €0.918",
+      "heading": "LPG: a flat line at a premium",
       "paragraphs": [
-        "Self-service GPL averaged €0.918 per litre in Liguria on 16 December, unchanged from the previous reading, and €0.083 (9.9%) above the national average of €0.835. GPL prices move in discrete steps rather than daily wiggles, which is why a flat day is normal for this fuel.",
-        "The weekly path is a staircase: €0.832 through weeks 30 to 33, then €0.8486 in week 34, €0.884 in weeks 35 and 36, a peak of €0.894 in weeks 41 and 42, and finally €0.918 from week 48. That is a 10.3% rise since week 30 versus 10.0% nationally (€0.7592 to €0.835). The percentage rise is nearly identical, but Liguria begins and ends about eight cents above the national level."
+        "LPG self-service was unchanged day over day at 0.9590 €/L in Marche. The national average is 0.8341, which puts the region 0.1249 €/L, or 15.0%, above it. Served LPG is 0.8732 €/L in Marche versus 0.8452 nationally.",
+        "The regional LPG series is remarkably flat: 0.8890 through W33, 0.8950 in W34, 0.8990 from W35, 0.9110 in W45 and 0.9590 since W46. That is a 7.9% rise overall (0.8890 to 0.9590 in W51), compared with +9.9% nationally (0.7592 to 0.8345). Marche's premium has therefore narrowed slightly, from 0.1298 €/L in W30 to 0.1245 in W51, but it remains the fuel where the region is most clearly more expensive than Italy."
       ]
     },
     {
       "fuel": "Metano",
-      "heading": "Metano: the fuel that kept climbing",
+      "heading": "Methane: from bargain to above average",
       "paragraphs": [
-        "Self-service Metano averaged €2.219 per kilogram in Liguria on 16 December, unchanged from the previous reading, and €0.0934 (4.4%) above the national average of €2.1256. It is the most expensive of the four fuels per unit in the region's self-service data, and it sits at the highest weekly level in the tracked history.",
-        "No other fuel comes close to its trajectory. Liguria's weekly average went from €1.429 in week 30 to €1.5835 in week 32, held there through week 36, then rose in steps to €1.7365 (week 37), €1.8722 (week 40), €1.989 (week 41), €2.125 (week 45) and €2.219 by week 50. That is +55.3% in total, versus +41.7% nationally. The regional gap has flipped: in week 30 Liguria was below the national average (€1.429 vs €1.4999), and today it is above it."
+        "Methane self-service was unchanged at 2.1324 €/L on 18 December, versus a national average of 2.1182, so Marche is 0.0142 above Italy. Served methane is 2.1602 in the region against 2.1458 nationally.",
+        "This is the headline of the weekly data. Methane in Marche rose from 1.4581 in W30 to 2.1324 in W51, a 46.2% increase (national: 1.4999 to 2.1219, +41.5%). In W36 the region was still 0.0338 below the national average (1.5818 vs 1.6156), but in W37 it edged ahead (1.7020 vs 1.7015) and has stayed ahead since. The sharpest regional move came between W40 and W41, when the weekly average jumped from 1.7908 to 1.8953 (+5.8%)."
       ]
     }
   ],
   "network_section": {
-    "heading": "The station network: 540 registered, 492 reporting",
+    "heading": "The Marche station network",
     "paragraphs": [
-      "The MIMIT registry lists 540 active stations in Liguria, and 492 of them reported prices on 16 December, a reporting rate of 91.1%. At the start of the tracked history on 21 July the region had 539 registered stations and 494 reporting, so the network has been essentially stable. Liguria accounts for about 2.2% of Italy's 24,010 registered stations.",
-      "Nationally, 21,636 of 24,010 stations reported, or 90.1%, so Liguria reports slightly better than the country as a whole. A reporting gap of 48 stations is small enough that averages are robust, but it is worth remembering that fuels sold at only a handful of sites, such as Metano and GPL, can move noticeably when a single station updates or drops out."
+      "The Marche registry lists 777 active stations, 724 of which reported prices on 18 December, a reporting rate of 93.2%. The national picture is 21,636 reporting out of 24,008 registered (90.1%), so Marche reports more reliably than the Italian average. Marche accounts for 3.2% of registered stations nationally.",
+      "At the start of the tracked history (21 July) the region had 774 registered and 734 reporting stations, a 94.8% rate. Registered stations have grown by three since then, while the number reporting on the latest day is ten lower. A rate of 93% means the regional averages rest on a very broad sample, but daily averages can still shift slightly when a handful of stations drop in or out of the feed."
     ]
   },
   "methodology_section": {
-    "heading": "How this report was made, with no human in the loop",
+    "heading": "How this report is made",
     "paragraphs": [
-      "Every figure in this report comes from the official MIMIT price and registry exports. An unattended pipeline built with Claude Code pulls the data, rebuilds the dashboard, picks the region of the day by alphabetical rotation across Italy's 20 regions, computes the weekly series, and writes the analysis you are reading, then renders this Word document and publishes everything to the live site.",
-      "A manually maintained spreadsheet needs someone to download, paste, recalculate and rewrite the commentary every day, and it is the first thing to be skipped when life gets busy. Here the whole chain, including the prose, regenerates itself daily from the data, so the report cannot drift out of date or quietly diverge from the numbers it describes."
+      "Everything in this report was generated automatically by an unattended pipeline built with Claude Code: the price download and processing, the weekly trend calculations, the daily rotation that picks the region (Marche's turn came up today), the charts and tables, and the writing you are reading. Nobody opened a spreadsheet this morning.",
+      "A manually maintained Excel sheet needs someone to paste in new data, rebuild pivot tables, re-check formulas and rewrite the commentary every day, and it silently goes stale the day that person is busy. This pipeline reruns from scratch each day, recomputes every figure from the source data, and publishes both the interactive dashboard and this report with no hand-off in between."
     ]
   },
   "closing": {
-    "heading": "Explore the data yourself",
+    "heading": "Explore the live dashboard",
     "paragraphs": [
-      "The live Fuel Dashboard opens on Agip Eni's brand-level view by default. Use the scope picker to switch to Region, Province, Municipality or another Operator or Brand, and see how your own area compares with the picture drawn here for Liguria."
+      "The live Fuel Dashboard opens on Agip Eni's brand-level view by default. Use the scope picker to switch to Region, Province, Municipality or another Operator/Brand and see how your own area compares with Marche and with Italy as a whole."
     ]
   },
-  "pull_quote": "Liguria's Metano is up 55.3% since July, against 41.7% for Italy, while Gasolio ends exactly where it began.",
-  "caption": "Today's region in the Fuel Dashboard spotlight is Liguria, and the most striking finding is Metano: its weekly average has climbed from €1.429 to €2.219 since the week of 20 July, up 55.3% against 41.7% nationally. Meanwhile Gasolio ended at €2.1771, essentially the same as in July (€2.1768), and Benzina is back under €1.90 at €1.8997 after peaking at €2.1802 in late September.\n\nFuel Dashboard is a live, interactive view of Italian fuel prices built on the official MIMIT data. Every day it updates itself, picks a new region, and writes a full regional report, with no manual work. Explore it here: https://adeo-blip.github.io/fuel-price-italy/\n\nI built it with Claude Code, and this is the case for using AI tools instead of a manual Excel sheet: the data download, the trend analysis, the charts and even the commentary regenerate automatically, so nothing goes stale. A spreadsheet only tells you the truth on the day someone last updated it.\n\n#FuelPrices #Italy #AI #ClaudeCode #DataAnalytics #Automation\n\nAdeo Patapo · adeopatapo@gmail.com"
+  "pull_quote": "Methane in Marche is up 46.2% since late July, flipping the region from below to above the national average.",
+  "caption": "Region of the day: Marche. The most interesting fuel finding is methane, up 46.2% in the weekly averages between late July and mid December (1.4581 to 2.1324), against +41.5% nationally. Marche went from 0.0418 below the national average to 0.0105 above it.\n\nMeanwhile petrol is down 3.6% over the same tracked weeks and sits at 1.8812 €/L self-service, just under the national 1.8883. Diesel has ended almost exactly where it started (+0.7%) after a September spike.\n\nThis comes from Fuel Dashboard, a self-updating interactive dashboard and report on Italian fuel prices. Every day an unattended pipeline downloads the data, recomputes the trends, picks a region, writes the report and publishes it, all built with Claude Code. No manual Excel sheet, no copy-paste, no stale numbers.\n\nIf you still maintain a spreadsheet by hand, this is the case for letting AI tools build the pipeline instead. Explore the live dashboard: https://adeo-blip.github.io/fuel-price-italy/\n\n#AI #ClaudeCode #DataAnalytics #Automation #FuelPrices #Dashboard\n\nAdeo Patapo · adeopatapo@gmail.com"
 }
